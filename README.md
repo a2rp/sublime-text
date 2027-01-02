@@ -1,4 +1,6 @@
-# Sublime Text Notes
+﻿# Sublime Text Notes
+
+![Sublime Text Notes overview](screenshot.png)
 
 Sublime Text is a fast text and code editor. You can use it to write and edit code, configuration files, notes, and other plain-text documents. It helps organize project files and makes common editing tasks quicker.
 
